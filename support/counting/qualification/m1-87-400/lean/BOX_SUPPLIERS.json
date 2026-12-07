@@ -1,0 +1,536 @@
+{
+  "scope": "Selected M1 box suppliers and branch bridges",
+  "base_commit": "77b4f361dc44284cd324daf857a6bcc35927383b",
+  "tracked_jet_data_sha256": "efac0f5587f0d216135e620d5592bf1ff04046a9e5b81f2bd8708638b79ac3c9",
+  "tracked_jet_generator_sha256": "bfcc30dcbd1db72c53da6069f5d53bfea4d76da077928158818f611bb973379e",
+  "run_count": 2,
+  "runs": [
+    {
+      "status": "PASS_FOR_SELECTED_DECLARATIONS",
+      "lean": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lake": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+      "packages": {
+        "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+        "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+        "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+        "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+        "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+        "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+        "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+        "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+        "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+      },
+      "odproof": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+      "odproof_focused_reader_sha256": "c5943cbe96fc791da30fee4e1d3893ad5948f4cf3a1023e7d2e511bb54d95b70",
+      "odproof_checker_code_sha256": "406378a6546a3b7c00555d5259d25ffdef136969cfd7c7893d76c6dc3a3b7e64",
+      "modules": {
+        "Complements": [
+          "residual_compact_profile",
+          "boxCount_iff_compactResidual",
+          "realCount_of_compactResidual"
+        ],
+        "CompactCover": [
+          "compact_minor_vanishing",
+          "compact_coarse_polynomial",
+          "compact_interval_baseline",
+          "compact_occurrence_cover"
+        ],
+        "SmoothChart": [
+          "finite_implicit_polynomial",
+          "source_implicit_polynomial",
+          "smooth_rectangle_minor_divisible"
+        ],
+        "SievePrimes": [
+          "mem_sievePrimes",
+          "sievePrimes_large",
+          "prime_divisor_panel_bound",
+          "squareCharacter_sum_on_square",
+          "squareCharacter_large_on_square",
+          "square_value_count_of_correlations"
+        ],
+        "RootGeometry": [
+          "normalized_root_product",
+          "root_mass_lower",
+          "scaledFactor_degree",
+          "scaled_factor_height_ge_one",
+          "scaled_factor_coefficient_le"
+        ]
+      },
+      "protected_comparisons": {
+        "realCount_of_compactResidual": "compact_to_real",
+        "smooth_rectangle_minor_divisible": "actual_rectangle",
+        "sievePrimes_large": "panel_large",
+        "root_mass_lower": "root_mass"
+      },
+      "source_sha256": {
+        "E365M1/Aggregation.lean": "f3969549fb6a58d140c731fb980bf469822ac2b26022c75003a2c196648b595a",
+        "E365M1/CompactCover.lean": "a7d5acf4035b8454816282a3f5e82e22c21601bc979e1dcd184ab7a48a1c5a9c",
+        "E365M1/Complements.lean": "0999ae1ad88d0fb77900e295184cacb1fdfbac850ec1b8ce46e09c58f568e123",
+        "E365M1/Modular.lean": "d10c8c09212b12d49feed6174d4e7c3d65f29ca751c558047e63c813ee9b22e3",
+        "E365M1/RootGeometry.lean": "972b442ab7504dfafb38e9e9d1e14161adcba08778ac878c2aeab4b536f26317",
+        "E365M1/SievePrimes.lean": "2092e076db16af238294b4bda3cadcda7ac024a3711716920ea507d67338be8b",
+        "E365M1/SmoothChart.lean": "84572f55a6f21f339be5d19ac42f67aa70d1b29ec4a0d9281ccd8512ddd74c06",
+        "E365M1/SquareSieve.lean": "2b94c46060b0db9cfe2b3bd792b71de764636442526c0f8dc45a3808cf218fec",
+        "E365M1/Targets.lean": "14122236436102b442493ae28e87e9bb7eb0f129b8fcdc9c7a88b7abb2bb6b84",
+        "ODProofScratch.lean": "220c11c60b40960d16d910f7b95b1fde53b7aa87c7a71d55d31d92006c0bd8f5"
+      },
+      "axioms_sha256": "4a326cff0d37468c02d468b56038adcb25c1cca3c2db694f6df21faef1fae9e8",
+      "export_sha256": "d9495c8da703d22cfef0cfe70bd06e7428d254071a776f318ac7e9a149f3c243",
+      "kernels": {
+        "leanchecker": {
+          "binary_sha256": "d70e645ea2b0e597d0ff4cf67aa0c268483fac0b5b2b991ca2d4cd7fb78ab73c",
+          "export_sha256": "d9495c8da703d22cfef0cfe70bd06e7428d254071a776f318ac7e9a149f3c243"
+        },
+        "lean4lean": {
+          "binary_sha256": "5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea",
+          "export_sha256": "d9495c8da703d22cfef0cfe70bd06e7428d254071a776f318ac7e9a149f3c243"
+        }
+      },
+      "commands": {
+        "build": {
+          "exit": 0,
+          "log_sha256": "5cc78fcfa8dc44ff56d997d491987326ed3737c86c265c2b16184b510ec1a810"
+        },
+        "protected_challenge": {
+          "exit": 0,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "readback": {
+          "exit": 0,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "compare_adverse": {
+          "exit": 1,
+          "log_sha256": "ca150aff2a9d7fc1cab37aa5c24f4a0eeab4c26f5aa99c739a34ecc1e48348d3"
+        },
+        "export": {
+          "exit": 0,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "leanchecker": {
+          "exit": 0,
+          "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+        },
+        "lean4lean": {
+          "exit": 0,
+          "log_sha256": "abcb7e64464e132eaf18c4a8ec0b8992716e27750903500eb099469b06743038"
+        }
+      },
+      "mode": "box-suppliers",
+      "witness_source": "audit/ODProofScratchBox.lean",
+      "transitive_axioms": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.residual_compact_profile"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.boxCount_iff_compactResidual"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.realCount_of_compactResidual"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.compact_minor_vanishing"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.compact_coarse_polynomial"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.compact_interval_baseline"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.compact_occurrence_cover"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.finite_implicit_polynomial"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.source_implicit_polynomial"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.smooth_rectangle_minor_divisible"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.mem_sievePrimes"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.sievePrimes_large"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.prime_divisor_panel_bound"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.squareCharacter_sum_on_square"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.squareCharacter_large_on_square"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.square_value_count_of_correlations"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.normalized_root_product"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.root_mass_lower"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.scaledFactor_degree"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.scaled_factor_height_ge_one"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.scaled_factor_coefficient_le"
+        }
+      ],
+      "kernel_readback": {
+        "leanchecker": "Lean default kernel accepts the solution",
+        "lean4lean": "checked 61082 declarations"
+      }
+    },
+    {
+      "status": "PASS_FOR_SELECTED_DECLARATIONS",
+      "lean": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lake": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+      "packages": {
+        "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+        "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+        "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+        "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+        "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+        "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+        "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+        "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+        "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+      },
+      "odproof": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+      "odproof_focused_reader_sha256": "c5943cbe96fc791da30fee4e1d3893ad5948f4cf3a1023e7d2e511bb54d95b70",
+      "odproof_checker_code_sha256": "406378a6546a3b7c00555d5259d25ffdef136969cfd7c7893d76c6dc3a3b7e64",
+      "modules": {
+        "TiltedJetData": [
+          "tilted_jet_cutoff_22",
+          "tilted_jet_cutoff_23",
+          "tilted_jet_cutoff_32",
+          "tilted_jet_cutoff_33",
+          "tilted_jet_cutoff_42",
+          "tilted_jet_cutoff_43",
+          "tilted_jet_cutoff_52",
+          "tilted_jet_cutoff_53"
+        ],
+        "BranchGeometry": [
+          "fixed_denominator_window",
+          "irreducible_quadratic_discriminant",
+          "finite_tilt_selection",
+          "integer_minor_vanishes_of_strict_bound"
+        ],
+        "SievePanel": [
+          "sieve_panel_avoiding_divisors",
+          "square_value_count_with_good_panel"
+        ],
+        "FactorLinearization": [
+          "coprime_factor_linearization",
+          "seed_factor_linearization"
+        ]
+      },
+      "protected_comparisons": {
+        "fixed_denominator_window": "denominator_window"
+      },
+      "source_sha256": {
+        "E365M1/BranchGeometry.lean": "f26ab7e0068c7a03754a3bf0215009b01155eee342450cd5fe7cc73435d9df0d",
+        "E365M1/FactorLinearization.lean": "b71bf42132e97d925d09b3c7a31800eb3e4481240a4c884eda8eff429240d4c4",
+        "E365M1/Modular.lean": "d10c8c09212b12d49feed6174d4e7c3d65f29ca751c558047e63c813ee9b22e3",
+        "E365M1/SievePanel.lean": "b81847ff14d3aa78ded44bfac2f85f3799533786993bce51ddace5e0c30dbcc2",
+        "E365M1/SievePrimes.lean": "2092e076db16af238294b4bda3cadcda7ac024a3711716920ea507d67338be8b",
+        "E365M1/SmoothChart.lean": "84572f55a6f21f339be5d19ac42f67aa70d1b29ec4a0d9281ccd8512ddd74c06",
+        "E365M1/SquareSieve.lean": "2b94c46060b0db9cfe2b3bd792b71de764636442526c0f8dc45a3808cf218fec",
+        "E365M1/Targets.lean": "14122236436102b442493ae28e87e9bb7eb0f129b8fcdc9c7a88b7abb2bb6b84",
+        "E365M1/TiltedJetData.lean": "efac0f5587f0d216135e620d5592bf1ff04046a9e5b81f2bd8708638b79ac3c9",
+        "E365M1/TiltedJets.lean": "6ffd1b826149e3fc31bbee8d9e7bc028859e5339a2b4f951d962f5542764be74",
+        "ODProofScratch.lean": "085f44f103599b6208e444aa936fdd829bd41205f74f1967876c5ad17aa75372"
+      },
+      "axioms_sha256": "02b70435e76f58d23b0c51eb64e03f993ec2e8ea60f6288395eb8cad956890aa",
+      "export_sha256": "ecffba5259de4a324a7d6aacf67ca8b5506b4d8637757b9cdb6431c2549cb060",
+      "kernels": {
+        "leanchecker": {
+          "binary_sha256": "d70e645ea2b0e597d0ff4cf67aa0c268483fac0b5b2b991ca2d4cd7fb78ab73c",
+          "export_sha256": "ecffba5259de4a324a7d6aacf67ca8b5506b4d8637757b9cdb6431c2549cb060"
+        },
+        "lean4lean": {
+          "binary_sha256": "5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea",
+          "export_sha256": "ecffba5259de4a324a7d6aacf67ca8b5506b4d8637757b9cdb6431c2549cb060"
+        }
+      },
+      "commands": {
+        "build": {
+          "exit": 0,
+          "log_sha256": "0331565f417245c0b7139440e156cfb2902408cc5701e21ac8b9e622560b2075"
+        },
+        "protected_challenge": {
+          "exit": 0,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "readback": {
+          "exit": 0,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "compare_adverse": {
+          "exit": 1,
+          "log_sha256": "c52e55fcd66e321e4492049d9fd377d247790a46db08910ea986276d27d4837c"
+        },
+        "export": {
+          "exit": 0,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "leanchecker": {
+          "exit": 0,
+          "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+        },
+        "lean4lean": {
+          "exit": 0,
+          "log_sha256": "c7525468c729e903f858786241edd6736de550d07d25652efe136b699382d559"
+        }
+      },
+      "mode": "branch-bridges",
+      "witness_source": "audit/ODProofScratchBranches.lean",
+      "transitive_axioms": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.tilted_jet_cutoff_22"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.tilted_jet_cutoff_23"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.tilted_jet_cutoff_32"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.tilted_jet_cutoff_33"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.tilted_jet_cutoff_42"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.tilted_jet_cutoff_43"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.tilted_jet_cutoff_52"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.tilted_jet_cutoff_53"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.fixed_denominator_window"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.irreducible_quadratic_discriminant"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.finite_tilt_selection"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.integer_minor_vanishes_of_strict_bound"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.sieve_panel_avoiding_divisors"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.square_value_count_with_good_panel"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.coprime_factor_linearization"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "root": "E365M1.seed_factor_linearization"
+        }
+      ],
+      "kernel_readback": {
+        "leanchecker": "Lean default kernel accepts the solution",
+        "lean4lean": "checked 44094 declarations"
+      }
+    }
+  ]
+}

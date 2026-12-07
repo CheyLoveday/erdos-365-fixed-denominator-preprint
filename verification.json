@@ -1,0 +1,54 @@
+{
+  "conclusion": "E365M1.BoxCount \u2192 E365M1.RealCount",
+  "first_development_export": {
+    "checker_outcomes": [
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "leanchecker",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "leanchecker-paranoid",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "lean4lean",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "nanoda",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "con-leche",
+        "returncode": 0,
+        "stage": "PASS"
+      },
+      {
+        "cleanup_confirmed": true,
+        "complete": true,
+        "name": "con-ron",
+        "returncode": 0,
+        "stage": "PASS"
+      }
+    ],
+    "modules": 98,
+    "run_id": "5f641930f811af629deb2a96df50bade"
+  },
+  "named_open_target": "E365M1.CompactResidualBoxCount",
+  "new_lean_run": false,
+  "scope": "Focused hosted verification of the listed development modules. CompactResidualBoxCount, the full 87/400 theorem and its final six-checker replay remain open."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ii-87-400",
+  "title": "Fixed-Denominator Sieves and an Improved Exponent for Consecutive Powerful Numbers",
+  "edition_date": "2026-12-07",
+  "stage": "private-release-candidate",
+  "planned_version": "v1.0.0-preprint",
+  "planned_repository": "CheyLoveday/erdos-365-fixed-denominator-preprint",
+  "deposit": {
+    "resource_type": "publication-preprint",
+    "version": "1.0.0-preprint",
+    "creators": [
+      {
+        "given_name": "Chey",
+        "family_name": "Loveday"
+      }
+    ],
+    "description": "A bound of X^(87/400+epsilon) for consecutive powerful pairs, obtained through tilted determinants, fixed-denominator square sieves and joint factor-height estimates. The original-method Lean development has partial coverage.",
+    "keywords": [
+      "consecutive powerful numbers",
+      "Erdős problem 365",
+      "number theory",
+      "determinant method"
+    ],
+    "paper_licence": "CC-BY-4.0",
+    "original_code_licence": "Apache-2.0",
+    "release_url": "https://github.com/CheyLoveday/erdos-365-fixed-denominator-preprint/releases/tag/v1.0.0-preprint"
+  }
+}

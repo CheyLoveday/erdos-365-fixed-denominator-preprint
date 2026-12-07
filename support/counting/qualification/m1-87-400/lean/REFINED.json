@@ -1,0 +1,493 @@
+{
+  "status": "PASS_FOR_SELECTED_DECLARATIONS",
+  "lean": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "lake": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+  "packages": {
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "odproof": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "odproof_focused_reader_sha256": "c5943cbe96fc791da30fee4e1d3893ad5948f4cf3a1023e7d2e511bb54d95b70",
+  "odproof_checker_code_sha256": "406378a6546a3b7c00555d5259d25ffdef136969cfd7c7893d76c6dc3a3b7e64",
+  "modules": {
+    "Aggregation": [
+      "shellCount_of_boxCount",
+      "naturalCount_of_shellCount",
+      "realCount_of_naturalCount",
+      "realCount_of_boxCount"
+    ],
+    "Boundary": [
+      "high_cusp_coefficients",
+      "fixed_denominator",
+      "fixed_multiplier",
+      "quadratic_leading_divisible",
+      "square_discriminant",
+      "source_fixed_denominator",
+      "source_fixed_multiplier",
+      "source_square_discriminant"
+    ],
+    "Modular": [
+      "evaluation_det_zero",
+      "chart_minor_divisible",
+      "modular_exponent_eq_choose"
+    ],
+    "ProfileData": [
+      "checkedProfiles_valid",
+      "checkedProfiles_keys",
+      "checkedProfiles_count"
+    ],
+    "RootBounds": [
+      "weakDual",
+      "root_mass_lt_one",
+      "scaled_root_mass_lt_one",
+      "cubic_mass_lt_one",
+      "quartic_mass_lt_one",
+      "root_window_budget"
+    ],
+    "RootCoarse": [
+      "root_coarse_inventory"
+    ],
+    "RootData": [
+      "checkedRootCases_valid",
+      "checkedRootCases_count"
+    ],
+    "Scaling": [
+      "normalized_ratio_error"
+    ],
+    "Source": [
+      "oriented_swap_iff",
+      "oriented_start_gap",
+      "oriented_coprime",
+      "oriented_ratio_error",
+      "oriented_tuple_recovers_start"
+    ],
+    "SquareSieve": [
+      "squareSieveBound"
+    ],
+    "Strip": [
+      "supplement_exponent"
+    ],
+    "WeightLower": [
+      "weight_threshold_lower"
+    ]
+  },
+  "protected_comparisons": {
+    "realCount_of_boxCount": "box_to_real",
+    "checkedProfiles_keys": "intended_profiles",
+    "checkedProfiles_valid": "profiles_readback",
+    "checkedRootCases_valid": "mass_duals_readback"
+  },
+  "source_sha256": {
+    "E365M1/Aggregation.lean": "f3969549fb6a58d140c731fb980bf469822ac2b26022c75003a2c196648b595a",
+    "E365M1/Boundary.lean": "a7319832c8de843d25cacf0ea61c84a5052839ae81b965c68e3e90be8d28990c",
+    "E365M1/Modular.lean": "d10c8c09212b12d49feed6174d4e7c3d65f29ca751c558047e63c813ee9b22e3",
+    "E365M1/ProfileCheck.lean": "b9644cc16b1201f8bc09a656a2e7449566e5e73e341b2071edf061b3aa919394",
+    "E365M1/ProfileData.lean": "3a10622c05cd3a2ccaf8453b7c12bce536f339ab06f3268158f158f64368895b",
+    "E365M1/RootBounds.lean": "0e8c3a5dd2222e04888c01f739f90817bf8bc83fed982a7ba5dfaef72bd7da77",
+    "E365M1/RootCheck.lean": "32ec9f4c7fee8a61ef850c9bc8eebc3dafe403c113a3f041b8cee719d8f99366",
+    "E365M1/RootCoarse.lean": "a5e3e5168100c8d708f3070745b8d2bf2d6557330d78201ed5330eb134c11b67",
+    "E365M1/RootData.lean": "efd7dd9130d8bb593be8bb2085cf778cfe51db999fafe29a4f36e29a119bd4be",
+    "E365M1/Scaling.lean": "11cb6548ef8b5c0d752c25ac3ff1268e5b8a0889282ed65df2bfbb6e0be0b811",
+    "E365M1/Source.lean": "e39d1463d92f3aca4207cea8b3798a86d60e8164af11014fb24952e76d2384d9",
+    "E365M1/SquareSieve.lean": "2b94c46060b0db9cfe2b3bd792b71de764636442526c0f8dc45a3808cf218fec",
+    "E365M1/Strip.lean": "aaaf5e17b657256afff132bdeaee04decc77ffe524bf2b4e756e2a8f9d3ba215",
+    "E365M1/Targets.lean": "14122236436102b442493ae28e87e9bb7eb0f129b8fcdc9c7a88b7abb2bb6b84",
+    "E365M1/WeightLower.lean": "c412e92266bd1efcd587817f2b77f44a215fd5ca810292f2fdd3112b6ee04a2d",
+    "E365M1/RootChunks0.lean": "e730e3ddd55808ad6afa4dff12dfbc9b7e3139bc9e585018909feeb0380d25ff",
+    "E365M1/RootChunks1.lean": "ffc7ccdf977e9257d3d300da6b38f0af0acf5161337607b99893e3ddfe178874",
+    "E365M1/RootChunks10.lean": "7d038cdc1ccd1229e58ae9feaf39ecc8d94692eeb040135d20900b3be8027e07",
+    "E365M1/RootChunks11.lean": "d5401ac101307780bfb58fc9709da37aacda48d0b3e4b2b280c65622fae25cff",
+    "E365M1/RootChunks12.lean": "be5d3295929a2a1c06eb402be89739a1178c2e39de3f0c759dbca66190d3b51c",
+    "E365M1/RootChunks13.lean": "3c89f19e4ed74b641ecbf24771101cf1954d7251161bc4758c9103dee5f380d9",
+    "E365M1/RootChunks2.lean": "f18f56e2b8381d2875d66fe3cb4e4f4fbd65cbbc5733c1036d3534f49a92fd34",
+    "E365M1/RootChunks3.lean": "ea5ceb1fc2e59dd4818743d2de6fd1b9e839a48c1bca82c1af958f6ad28fc5d9",
+    "E365M1/RootChunks4.lean": "8d18909b63bddb6eea0ec417e5818dc87a20877384fa68039f19fc6da1a7a072",
+    "E365M1/RootChunks5.lean": "9d083a4caec87200d2c9bcad606523af53ac19612add6750236a26be6a992366",
+    "E365M1/RootChunks6.lean": "5206f687ae67c41ee2bcd8b4029a7a8ae667dc82cd9e48f9b447986766806fe8",
+    "E365M1/RootChunks7.lean": "5686a27e252f0fc32014f6f6bf96ba1f31699345aa5c7122c8e9696f15f8819f",
+    "E365M1/RootChunks8.lean": "a819306f7adabfb28a397a011b6d950a98f43f9a7e814024b7a239746f169be1",
+    "E365M1/RootChunks9.lean": "2a09fa581cb4643f55a1495f688d1a180cdf328bf5af25ef9cf5484d97d42302",
+    "ODProofScratch.lean": "b6eebbb50e7a5caf811ad89bee6496e914f1457c1b6e80316aaa97ad916e7a86"
+  },
+  "axioms_sha256": "c8050a5aa82bb5ffe3a876447dffaa9641ef7b9a7a25ac082b90e6d535e66ddf",
+  "export_sha256": "587e7a7d3d27f7a4bb8f1a04f1c1ed3f4f9f3c8cf88ad987089584636e2a8ceb",
+  "kernels": {
+    "leanchecker": {
+      "binary_sha256": "d70e645ea2b0e597d0ff4cf67aa0c268483fac0b5b2b991ca2d4cd7fb78ab73c",
+      "export_sha256": "587e7a7d3d27f7a4bb8f1a04f1c1ed3f4f9f3c8cf88ad987089584636e2a8ceb"
+    },
+    "lean4lean": {
+      "binary_sha256": "5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea",
+      "export_sha256": "587e7a7d3d27f7a4bb8f1a04f1c1ed3f4f9f3c8cf88ad987089584636e2a8ceb"
+    }
+  },
+  "stages": {
+    "build_RootChunks0": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build_RootChunks1": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build_RootChunks10": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build_RootChunks11": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build_RootChunks12": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build_RootChunks13": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build_RootChunks2": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build_RootChunks3": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build_RootChunks4": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build_RootChunks5": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build_RootChunks6": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build_RootChunks7": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build_RootChunks8": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build_RootChunks9": {
+      "exit": 0,
+      "log_sha256": "a7a402a9a0ce7ec968f0f42d4c0e9cb0472f91b0b61fc8835e7c9d3a9806589e"
+    },
+    "build": {
+      "exit": 0,
+      "log_sha256": "8392ecc5e8eddf8f5caae374f0464c2c469c25701fa47db8b6801757192041e5"
+    },
+    "protected_challenge": {
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "readback": {
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "compare_adverse": {
+      "exit": 1,
+      "log_sha256": "c09f65778f82b692de0512e24f5dc64e176b8089e1daa32899785e18caeec2af"
+    },
+    "export": {
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "leanchecker": {
+      "exit": 0,
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    "lean4lean": {
+      "exit": 0,
+      "log_sha256": "de9e1668048fa5a0f0de64a57ca582e7ffc60436aa1bcacaffe1bc9b7e94f9fa"
+    }
+  },
+  "transitive_axioms": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.shellCount_of_boxCount"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.naturalCount_of_shellCount"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.realCount_of_naturalCount"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.realCount_of_boxCount"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "root": "E365M1.high_cusp_coefficients"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.fixed_denominator"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.fixed_multiplier"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.quadratic_leading_divisible"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.square_discriminant"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.source_fixed_denominator"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.source_fixed_multiplier"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.source_square_discriminant"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.evaluation_det_zero"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.chart_minor_divisible"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.modular_exponent_eq_choose"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "root": "E365M1.checkedProfiles_valid"
+    },
+    {
+      "axioms": [],
+      "root": "E365M1.checkedProfiles_keys"
+    },
+    {
+      "axioms": [],
+      "root": "E365M1.checkedProfiles_count"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.weakDual"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.root_mass_lt_one"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.scaled_root_mass_lt_one"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.cubic_mass_lt_one"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.quartic_mass_lt_one"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.root_window_budget"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "root": "E365M1.root_coarse_inventory"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "root": "E365M1.checkedRootCases_valid"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "root": "E365M1.checkedRootCases_count"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.normalized_ratio_error"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "root": "E365M1.oriented_swap_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.oriented_start_gap"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "root": "E365M1.oriented_coprime"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.oriented_ratio_error"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.oriented_tuple_recovers_start"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.squareSieveBound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.supplement_exponent"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.weight_threshold_lower"
+    }
+  ],
+  "kernel_readback": {
+    "leanchecker": "Lean default kernel accepts the solution",
+    "lean4lean": "checked 20379 declarations"
+  },
+  "canonical_source_commit": "befb5a4c822a9d0b143f8d61a33eae7f7cddcdf8"
+}

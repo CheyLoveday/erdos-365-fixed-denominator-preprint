@@ -1,0 +1,404 @@
+{
+  "status": "PASS_FOR_SELECTED_DECLARATIONS",
+  "lean": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "lake": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+  "packages": {
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "odproof": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "odproof_focused_reader_sha256": "c5943cbe96fc791da30fee4e1d3893ad5948f4cf3a1023e7d2e511bb54d95b70",
+  "odproof_checker_code_sha256": "406378a6546a3b7c00555d5259d25ffdef136969cfd7c7893d76c6dc3a3b7e64",
+  "modules": {
+    "Aggregation": [
+      "shellCount_of_boxCount",
+      "naturalCount_of_shellCount",
+      "realCount_of_naturalCount",
+      "realCount_of_boxCount"
+    ],
+    "Boundary": [
+      "high_cusp_coefficients",
+      "fixed_denominator",
+      "fixed_multiplier",
+      "quadratic_leading_divisible",
+      "square_discriminant",
+      "source_fixed_denominator",
+      "source_fixed_multiplier",
+      "source_square_discriminant"
+    ],
+    "Modular": [
+      "evaluation_det_zero",
+      "chart_minor_divisible",
+      "modular_exponent_eq_choose"
+    ],
+    "ProfileData": [
+      "checkedProfiles_valid",
+      "checkedProfiles_keys",
+      "checkedProfiles_count"
+    ],
+    "RootBounds": [
+      "weakDual",
+      "root_mass_lt_one",
+      "scaled_root_mass_lt_one",
+      "cubic_mass_lt_one",
+      "quartic_mass_lt_one",
+      "root_window_budget"
+    ],
+    "RootCoarse": [
+      "root_coarse_inventory"
+    ],
+    "Scaling": [
+      "normalized_ratio_error"
+    ],
+    "Source": [
+      "oriented_swap_iff",
+      "oriented_start_gap",
+      "oriented_coprime",
+      "oriented_ratio_error",
+      "oriented_tuple_recovers_start"
+    ],
+    "SquareSieve": [
+      "squareSieveBound"
+    ],
+    "Strip": [
+      "supplement_exponent"
+    ],
+    "WeightLower": [
+      "weight_threshold_lower"
+    ]
+  },
+  "protected_comparisons": {
+    "realCount_of_boxCount": "box_to_real",
+    "checkedProfiles_keys": "intended_profiles",
+    "checkedProfiles_valid": "profiles_readback"
+  },
+  "source_sha256": {
+    "E365M1/Aggregation.lean": "f3969549fb6a58d140c731fb980bf469822ac2b26022c75003a2c196648b595a",
+    "E365M1/Boundary.lean": "a7319832c8de843d25cacf0ea61c84a5052839ae81b965c68e3e90be8d28990c",
+    "E365M1/Modular.lean": "d10c8c09212b12d49feed6174d4e7c3d65f29ca751c558047e63c813ee9b22e3",
+    "E365M1/ProfileCheck.lean": "b9644cc16b1201f8bc09a656a2e7449566e5e73e341b2071edf061b3aa919394",
+    "E365M1/ProfileData.lean": "3a10622c05cd3a2ccaf8453b7c12bce536f339ab06f3268158f158f64368895b",
+    "E365M1/RootBounds.lean": "0e8c3a5dd2222e04888c01f739f90817bf8bc83fed982a7ba5dfaef72bd7da77",
+    "E365M1/RootCheck.lean": "32ec9f4c7fee8a61ef850c9bc8eebc3dafe403c113a3f041b8cee719d8f99366",
+    "E365M1/RootCoarse.lean": "a5e3e5168100c8d708f3070745b8d2bf2d6557330d78201ed5330eb134c11b67",
+    "E365M1/Scaling.lean": "11cb6548ef8b5c0d752c25ac3ff1268e5b8a0889282ed65df2bfbb6e0be0b811",
+    "E365M1/Source.lean": "e39d1463d92f3aca4207cea8b3798a86d60e8164af11014fb24952e76d2384d9",
+    "E365M1/SquareSieve.lean": "2b94c46060b0db9cfe2b3bd792b71de764636442526c0f8dc45a3808cf218fec",
+    "E365M1/Strip.lean": "aaaf5e17b657256afff132bdeaee04decc77ffe524bf2b4e756e2a8f9d3ba215",
+    "E365M1/Targets.lean": "14122236436102b442493ae28e87e9bb7eb0f129b8fcdc9c7a88b7abb2bb6b84",
+    "E365M1/WeightLower.lean": "c412e92266bd1efcd587817f2b77f44a215fd5ca810292f2fdd3112b6ee04a2d",
+    "ODProofScratch.lean": "c74fefa93bb4315234757010adebaae61db6aebc67c1ce370c025fa6f190cb38"
+  },
+  "axioms_sha256": "810bf21d4d6d0d4872387a9a2374258e377142d6fd8d10dcf9af6588465a821d",
+  "export_sha256": "b439e884f5178e866db8fc1b9946535ef0d9527a60ac7061de40dfdec71e3bd4",
+  "kernels": {
+    "leanchecker": {
+      "binary_sha256": "d70e645ea2b0e597d0ff4cf67aa0c268483fac0b5b2b991ca2d4cd7fb78ab73c",
+      "export_sha256": "b439e884f5178e866db8fc1b9946535ef0d9527a60ac7061de40dfdec71e3bd4"
+    },
+    "lean4lean": {
+      "binary_sha256": "5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea",
+      "export_sha256": "b439e884f5178e866db8fc1b9946535ef0d9527a60ac7061de40dfdec71e3bd4"
+    }
+  },
+  "stages": {
+    "build": {
+      "exit": 0,
+      "log_sha256": "895a22b03aa04cadf878019ea6c899e85e2dfb02d6a12c7eb70a488c6e4a8c29"
+    },
+    "protected_challenge": {
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "readback": {
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "compare_adverse": {
+      "exit": 1,
+      "log_sha256": "c09f65778f82b692de0512e24f5dc64e176b8089e1daa32899785e18caeec2af"
+    },
+    "export": {
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "leanchecker": {
+      "exit": 0,
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    "lean4lean": {
+      "exit": 0,
+      "log_sha256": "02319af5c5c67b66f45c46240562fab0c2a48b6022002427dbf37d854d134415"
+    }
+  },
+  "transitive_axioms": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.shellCount_of_boxCount"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.naturalCount_of_shellCount"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.realCount_of_naturalCount"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.realCount_of_boxCount"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "root": "E365M1.high_cusp_coefficients"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.fixed_denominator"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.fixed_multiplier"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.quadratic_leading_divisible"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.square_discriminant"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.source_fixed_denominator"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.source_fixed_multiplier"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.source_square_discriminant"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.evaluation_det_zero"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.chart_minor_divisible"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.modular_exponent_eq_choose"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "root": "E365M1.checkedProfiles_valid"
+    },
+    {
+      "axioms": [],
+      "root": "E365M1.checkedProfiles_keys"
+    },
+    {
+      "axioms": [],
+      "root": "E365M1.checkedProfiles_count"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.weakDual"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.root_mass_lt_one"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.scaled_root_mass_lt_one"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.cubic_mass_lt_one"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.quartic_mass_lt_one"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.root_window_budget"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "root": "E365M1.root_coarse_inventory"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.normalized_ratio_error"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "root": "E365M1.oriented_swap_iff"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.oriented_start_gap"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "root": "E365M1.oriented_coprime"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.oriented_ratio_error"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.oriented_tuple_recovers_start"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.squareSieveBound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.supplement_exponent"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "E365M1.weight_threshold_lower"
+    }
+  ],
+  "kernel_readback": {
+    "leanchecker": "Lean default kernel accepts the solution",
+    "lean4lean": "checked 20026 declarations"
+  }
+}

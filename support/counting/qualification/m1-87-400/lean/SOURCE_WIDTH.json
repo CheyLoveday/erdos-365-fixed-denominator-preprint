@@ -1,0 +1,24 @@
+{
+  "lean": "4.35.0",
+  "odproof": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "declaration": "E365M1.source_normal_width",
+  "source_sha256": "97ff171c559daf4674e9b42a8cacd8947320e44f647e68007edc2aa16d750618",
+  "export_sha256": "1addb27f8cc38f00ea2da33fe54360ec6cf7955c65587be32c5f10ea4034c1a8",
+  "checks": {
+    "leanchecker": {
+      "exit": 0,
+      "binary_sha256": "d70e645ea2b0e597d0ff4cf67aa0c268483fac0b5b2b991ca2d4cd7fb78ab73c",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    "lean4lean": {
+      "exit": 0,
+      "binary_sha256": "5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea",
+      "log_sha256": "2a3bb42551c2ae126aadc3eb1ce04ae1e12033581dd2a154f78de42c4ed683cc"
+    }
+  },
+  "transitive_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
